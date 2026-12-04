@@ -1,26 +1,31 @@
 ---
-output:
-  html_document
+format:
+  html:
+    toc: false
 ---
 
-![](assets/GEMs-v2-transparent.png)
-
-### **About**
-
-Welcome! This is the main website for the Genomics Education Modules (GEMs) Program, a collaborative project between [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html), [Clovis Community College](https://www.cloviscollege.edu/), [Guttman Community College](https://guttman.cuny.edu/), [El Paso Community College](https://www.epcc.edu/), and [Georgetown University](https://www.georgetown.edu/).
-
-Our team focuses specifically on [genomic data science](https://www.genome.gov/about-genomics/fact-sheets/Genomic-Data-Science), an interdisciplinary field that combines both biology and computational skills. Here, you will be able to find links to our modules to use in the classroom or workplace.
-
-```{r, fig.align='center', fig.alt= "GEMs includes data driven modules, in person learn-a-thon, authentic support, and scalable materials, surrounded by a system of feedback and iteration.", echo = FALSE, out.width="60%"}
-knitr::include_graphics("resources/images/gems_concept.png")
+```{r, fig.align='center', fig.alt= "GEMs icon is a laptop depicting a DNA molecule and bases A T C and G.", echo = FALSE, out.width="70%"}
+knitr::include_graphics("assets/GEMs-v2-transparent.png")
 ```
+
+<br> 
+
+### Welcome!
+
+The Genomics Education Modules (GEMs) Program is an NHGRI-funded collaboration among [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html), [Clovis Community College](https://www.cloviscollege.edu/), [Guttman Community College](https://guttman.cuny.edu/), [El Paso Community College](https://www.epcc.edu/), and [Georgetown University](https://www.georgetown.edu/).
+
+We focus on making [genomic data science](https://www.genome.gov/about-genomics/fact-sheets/Genomic-Data-Science), an interdisciplinary field that combines both biology and computational skills, approachable for entry-level college classrooms and beyond. 
+
+<br>
 
 :::: {.project-callout}
 
-![](assets/icons/laptop-and-light-bulb.png)
+![](assets/icons/laptop-content.png)
 
 ::: {.project-copy}
 ### Explore GEMs modules
+
+Browse content for the classroom.
 :::
 
 [Our modules](modules.qmd){.project-button}
@@ -31,7 +36,7 @@ knitr::include_graphics("resources/images/gems_concept.png")
 
 :::: {.project-callout}
 
-![](assets/icons/responsibility-team.png)
+![](assets/icons/group-chat-team-conversation-wide.png)
 
 ::: {.project-copy}
 ### Get to know us
