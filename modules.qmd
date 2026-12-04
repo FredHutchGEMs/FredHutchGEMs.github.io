@@ -1,7 +1,7 @@
 ---
 title: "**Modules**"
-output:
-  html_document
+format:
+  html: default
   docx:
     prefer-html: true
 ---
