@@ -63,7 +63,7 @@ contents <- contents %>%
           classes = NA) %>% # Fill in classes
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/family_markers.html">"Family Markers: Using Multiply-Affected Families to Identify Risk Genes"</a>'),
           length = "1.5 hours",
-          topics = "Hardy-Weinberg, Drift, Natural Slection", 
+          topics = "Bipolar Disorder, Genetics, Pedigree", 
           description = "This activity teaches students to interpret pedigree information and use bioinformatics tools (R) to build pedigrees for tracking disease traits in families.",
           classes = NA) %>% # Fill in classes
     add_row(module = paste0('<a href=\"https://genomicseducation.org/module/genomic_med_prs.html">"Genomic Medicine: Polygenic Risk Score Calculation"</a>'),
@@ -73,7 +73,7 @@ contents <- contents %>%
           classes = "Introductory Biology, Biology for Non-Majors") %>%
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/pop_gen_hwe.html">"Population Genetics: Fish Pond Simulator"</a>'),
           length = "1.5 hours",
-          topics = "Bipolar Disorder, Genetics, Pedigree", 
+          topics = "Hardy-Weinberg, Drift, Natural Slection", 
           description = "This module uses the PopGen Fishbowl simulator to model natural selection and genetic drift, as well as explore whether populations are at Hardy-Weinberg equilibrium.",
           classes = "Introductory Biology, Evolution") 
 # Add research modules
