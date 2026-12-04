@@ -1,0 +1,5 @@
+project:
+  render:
+    - "module/*"
+    - "!modules.qmd"
+  output-dir: docs/docx
