@@ -1,0 +1,15 @@
+{
+  "hash": "2540d075abcc4d3812994e956edbe931",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nformat:\n  html:\n    toc: false\n---\n\n\n::: {.cell layout-align=\"center\"}\n::: {.cell-output-display}\n![](assets/GEMs-v2-transparent.png){fig-align='center' fig-alt='GEMs icon is a laptop depicting a DNA molecule and bases A T C and G.' width=70%}\n:::\n:::\n\n\n<br> \n\n### Welcome!\n\nThe Genomics Education Modules (GEMs) Program is an NHGRI-funded collaboration among [Fred Hutch Cancer Center](https://www.fredhutch.org/en.html), [Clovis Community College](https://www.cloviscollege.edu/), [Guttman Community College](https://guttman.cuny.edu/), [El Paso Community College](https://www.epcc.edu/), and [Georgetown University](https://www.georgetown.edu/).\n\nWe focus on making [genomic data science](https://www.genome.gov/about-genomics/fact-sheets/Genomic-Data-Science), an interdisciplinary field that combines both biology and computational skills, approachable for entry-level college classrooms and beyond. \n\n<br>\n\n:::: {.project-callout}\n\n![](assets/icons/laptop-content.png)\n\n::: {.project-copy}\n### Explore GEMs modules\n\nBrowse content for the classroom.\n:::\n\n[Our modules](modules.qmd){.project-button}\n\n::::\n\n<br>\n\n:::: {.project-callout}\n\n![](assets/icons/group-chat-team-conversation-wide.png)\n\n::: {.project-copy}\n### Get to know us\n\nMeet the team behind GEMs.\n:::\n\n[Our team](team.qmd){.project-button}\n\n::::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
