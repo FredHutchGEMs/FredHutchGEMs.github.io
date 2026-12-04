@@ -2,6 +2,8 @@
 title: "**Modules**"
 output:
   html_document
+  docx:
+    prefer-html: true
 ---
 
 GEMs is a collection of short, experiential activities built for developing biology and computational skills. 

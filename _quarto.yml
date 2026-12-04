@@ -34,6 +34,3 @@ format:
       - file: assets/header.html
     toc: true
     link-external-newwindow: true
-  docx:
-    prefer-html: true
-    
