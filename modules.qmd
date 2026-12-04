@@ -21,13 +21,13 @@ contents <- tibble(module = character(),
 contents <- contents %>% 
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/AOU_ethics.html">All of Us: Understanding Ethics</a>'),
           length = "45 minutes",
-          topics = "Ethics, Genomics",
-          description = "This module uses the All of Us Data Browser to encourage critical thinking on ehtical concepts in human genomics",
+          topics = "bioethics, human genetic variation, public health",
+          description = "Learners use the All of Us Data Browser to think critically on ethical concepts in human genomics",
           tools = NA) %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/dna_forensics.html">Forensic Case Files: DNA Barcoding</a>'),
           length = "30 minutes",
           topics = "DNA Barcoding, Species Identification",
-          description = "This activity explores forensic uses of DNA barcoding.",
+          description = "Learners explore forensic uses of DNA barcoding.",
           tools = NA) %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/AI_genomics.html">Gut Check: AI and Genomic Literature</a>'),
           length = "45 minutes",
