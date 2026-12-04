@@ -29,8 +29,8 @@ website:
 
 format:
   html:
-    css: assets/styles.css
+    css: styles.css
     include-in-header:
-      - file: assets/header.html
+      - file: header.html
     toc: true
     link-external-newwindow: true
