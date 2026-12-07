@@ -26,7 +26,7 @@ contents <- contents %>%
           tools = "AoU Data Browser, Word or Google Doc") %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/dna_forensics.html">Forensic Case Files: DNA Barcoding</a>'),
           length = "30 minutes",
-          topics = "DNA barcoding, Species identification",
+          topics = "Databases, DNA barcoding, Evolution, Genetic variation, Systematics",
           description = "Learners explore forensic uses of DNA barcoding.",
           tools = NA) %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/AI_genomics.html">Gut Check: AI and Genomic Literature</a>'),
@@ -38,12 +38,12 @@ contents <- contents %>%
 contents <- contents %>% 
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/database_detectives.html">Database Detectives: Exploring Public Genomic Databases</a>'),
           length = "2 hours",
-          topics = "Curated Databases, Homologs and Orthologs, Model Organisms, Gene Ontology, Genome Assembly", 
+          topics = "Databases, Homology, Gene Ontology, Genome Assembly, Model Organisms", 
           description = "This activity guides students through using publicly-available genomics databases.",
           tools = NA) %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/dna_barcoding.html">DNA Barcoding: Forensic Investigators</a>'),
           length = "1.5 hours",
-          topics = "DNA Barcoding, Curated Databases, Species Identification", 
+          topics = "Databases, DNA barcoding, Evolution, Genetic variation, Systematics", 
           description = "This activity explores forensic uses of DNA barcoding and DNA reference datasets.",
           tools = NA) %>% # Fill in tools
   add_row(module = "DNA Fingerprinting (coming soon!)", 
@@ -58,36 +58,36 @@ contents <- contents %>%
           tools = NA) %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/epigenetics_explorer.html">Epigenetics Explorer: Differentiating Cell Types</a>'),
           length = "1 hour",
-          topics = "Epigenetics", # Fill in additional topics 
+          topics = "Cell biology, Epigenetics, Gene Expression, Histone modification, HOX genes", # Fill in additional topics 
           description = "This activity teaches students to use the UCSC Genome Browser to explore differences in epigenetic signals across cell types.",
           tools = NA) %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/family_markers.html">Family Markers: Using Multiply-Affected Families to Identify Risk Genes</a>'),
           length = "1.5 hours",
-          topics = "Bipolar Disorder, Genetics, Pedigree", 
+          topics = "Genotype and phenotype, Human genetics, Inheritance, Pedigree, Quantitative biology", 
           description = "This activity teaches students to interpret pedigree information and use bioinformatics tools (R) to build pedigrees for tracking disease traits in families.",
           tools = NA) %>% # Fill in tools
     add_row(module = paste0('<a href=\"https://genomicseducation.org/module/genomic_med_prs.html">Genomic Medicine: Polygenic Risk Score Calculation</a>'),
           length = "1.5 hours",
-          topics = "PRS Calculation, Genetic Testing, Ancestry", 
+          topics = "Ancestry, Genetic testing, Human genetics, Quantitative biology", 
           description = "This activity will walk through how to use an online polygenic risk score (PRS) calculator, as well as how to interpret the outcome.",
           tools = NA) %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/pop_gen_hwe.html">Population Genetics: Fish Pond Simulator</a>'),
           length = "1.5 hours",
-          topics = "Hardy-Weinberg, Drift, Natural Slection", 
+          topics = "Evolution, Genetic drift, Hardy-Weinberg, Natural selection", 
           description = "This module uses the PopGen Fishbowl simulator to model natural selection and genetic drift, as well as explore whether populations are at Hardy-Weinberg equilibrium.",
            tools = NA) # Fill in tools
 # Add research modules
 contents <- contents %>%
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/mouse_gutbrain_de.html">Differential Expression and the Mouse Gut-Brain Axis</a>'),
           length = "1.5 hours",
-          topics = "Differential Expression, Gut-brain Axis, Neurodevelopmental disorders, Neurodegenerative Disorders", 
+          topics = "Gene expression, Gut microbiome, Model species, Nervous system, Quantitative biology", 
           description = "This module introduces students to differential expression analyses using the R programming language.",
           tools = NA) # Fill in tools
 # Add other modules
 contents <- contents %>%
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/exam_phys.html">Exam Physiology: Wearable Data and Stress</a>'),
           length = "2 hours",
-          topics = "Correlation, Physiological Data, Stress-monitoring Devices", 
+          topics = "Anatomy and physiology, Data interpretation, Quantitative biology, Wearables data", 
           description = "This module introduces data analysis of physiology data.",
           tools = NA) # Fill in tools
 
