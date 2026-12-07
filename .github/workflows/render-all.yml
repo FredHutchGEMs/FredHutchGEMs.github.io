@@ -73,10 +73,15 @@ jobs:
         id: site
         run: quarto render
       
-      # Custom for GEMs: render questions_only from qmd files
+      # Custom for GEMs: create qmd files that only contain the questions
       - name: Run render questions only file
         id: qmdquestions
         run: Rscript --vanilla resources/questions_only.R   
+        
+      # Custom for GEMs: render html from qmd files
+      - name: Run render html of modules
+        id: htmlModules
+        run: quarto render --profile docx --to html
         
       # Custom for GEMs: render docx from qmd files
       - name: Run render docx
