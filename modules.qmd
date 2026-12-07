@@ -21,17 +21,17 @@ contents <- tibble(module = character(),
 contents <- contents %>% 
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/AOU_ethics.html">All of Us: Understanding Ethics</a>'),
           length = "45 minutes",
-          topics = "bioethics, human genetic variation, public health",
+          topics = "Bioethics, Data interpretation, Genetic variation, Human genetics, Public health, Population genetics",
           description = "Learners use the All of Us Data Browser to think critically on ethical concepts in human genomics",
-          tools = NA) %>% # Fill in tools
+          tools = "AoU Data Browser, Word or Google Doc") %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/dna_forensics.html">Forensic Case Files: DNA Barcoding</a>'),
           length = "30 minutes",
-          topics = "DNA Barcoding, Species Identification",
+          topics = "DNA barcoding, Species identification",
           description = "Learners explore forensic uses of DNA barcoding.",
           tools = NA) %>% # Fill in tools
   add_row(module = paste0('<a href=\"https://genomicseducation.org/module/AI_genomics.html">Gut Check: AI and Genomic Literature</a>'),
           length = "45 minutes",
-          topics = "artificial intelligence (AI), bioethics, science or information literacy, scientific literature",
+          topics = "Artificial intelligence (AI), Bioethics, Information literacy, Scientific literature",
           description = "Learners use a critical approach to evaluate the validity of scientific information provided by Large Language Model (LLM) chat sources.",
           tools = "AI chatbot, Word or Google Doc") # Fill in tools
 # Add lab-period modules
@@ -93,14 +93,17 @@ contents <- contents %>%
 
 # Order modules
 contents <- contents %>%
-  mutate(length_sort = case_when(
-           str_detect(length, "minute") ~ readr::parse_number(length),
-            str_detect(length, "hour") ~ 60 * readr::parse_number(length)),
-         module_sort = str_extract(module, '(?<=">)[^<]+(?=</a>)') %>%
-           str_remove_all('^"|"$') %>%
-           coalesce(module) %>%
-           tolower) %>%
-  arrange(length_sort, module_sort) 
+  mutate(
+    length_sort = case_when(
+      str_detect(length, "minute") ~ readr::parse_number(length),
+      str_detect(length, "hour") ~ 60 * readr::parse_number(length)
+    ),
+    module_sort = str_extract(module, '(?<=">)[^<]+(?=</a>)') %>%
+      str_remove_all('^"|"$') %>%
+      coalesce(module) %>%
+      tolower
+  ) %>%
+  arrange(length_sort, module_sort)
 
 # Make DataTable
 datatable(contents,
@@ -108,11 +111,13 @@ datatable(contents,
           colnames = c("Module", "Estimated time", "Topics", "Description", "Tools", "", ""),
           filter = "top", 
           options = list(paging = FALSE,
-                         autoWidth = TRUE,
-                         columnDefs = list(
-                         list(orderData = 6, targets = 0), # Sort "module" by "module_sort"
-                         list(orderData = 5, targets = 1), # Sort "length" by "length_sort" 
-                         list(visible = FALSE, targets = c(5, 6)))), # Hide "length_sort" and "module_sort"
+                         autoWidth = TRUE, columnDefs = list(
+                           list(orderData = 6, targets = 0), # Sort "module" by "module_sort"
+                           list(orderData = 5, targets = 1), # Sort "length" by "length_sort"
+                           list(visible = FALSE, targets = c(5, 6)), # Hide "length_sort" and "module_sort"
+                           list(render = JS(paste(
+                             readLines("resources/render_pills.js"), collapse = "\n"
+                           )), targets = c(2, 4)))), 
           escape = FALSE) %>%
   formatStyle(columns = names(contents), fontSize = "85%")
 ```
